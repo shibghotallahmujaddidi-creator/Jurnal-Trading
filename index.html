@@ -1,0 +1,105 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jurnal Disiplin</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#05070f">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--bg:#05070f;--cd:#0d1426cc;--ln:#1d2c52;--tx:#e6f0ff;--mu:#7f8fb3;--cy:#00f0ff;--vi:#8a5cff;--gr:#00ffa3;--rd:#ff3d71;--am:#ffb800}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;color:var(--tx);font:15px system-ui,sans-serif;min-height:100vh;padding:env(safe-area-inset-top) 0 96px;background:linear-gradient(#1d2c5222 1px,transparent 1px) 0 0/100% 32px,radial-gradient(800px 420px at 90% -10%,#2a1a6e66,transparent),radial-gradient(600px 380px at -10% 5%,#00f0ff22,transparent),var(--bg)}
+header{padding:18px 16px 4px}h1{margin:0;font:700 20px ui-monospace,monospace;letter-spacing:2px;background:linear-gradient(90deg,var(--cy),var(--vi));-webkit-background-clip:text;color:transparent}
+header small{color:var(--mu)}main{padding:10px 14px;max-width:560px;margin:auto}
+.card,.ban{background:var(--cd);border:1px solid var(--ln);border-radius:16px;padding:14px;margin:0 0 12px;backdrop-filter:blur(8px)}
+.ban{display:flex;flex-direction:column;gap:4px;border-color:var(--gr);box-shadow:0 0 18px #00ffa322}.ban.lk{border-color:var(--rd);box-shadow:0 0 18px #ff3d7133}
+.ban span{color:var(--mu);font-size:13px}.cd{font:700 30px ui-monospace,monospace;color:var(--am)}
+h3,h4{margin:0 0 10px}h3 small{color:var(--mu);font-weight:400;font-size:12px}h4{color:var(--cy);font:600 12px ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase}
+label{display:block;color:var(--mu);font-size:12px;margin:10px 0 4px}
+input,textarea{width:100%;background:#070c1a;border:1px solid var(--ln);border-radius:12px;color:var(--tx);padding:12px;font:16px ui-monospace,system-ui;outline:0}
+input:focus,textarea:focus{border-color:var(--cy);box-shadow:0 0 10px #00f0ff44}textarea{min-height:64px;resize:vertical}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{padding:10px 14px;border:1px solid var(--ln);border-radius:99px;color:var(--mu)}.chip.on{color:#001;background:var(--cy);border-color:var(--cy);box-shadow:0 0 14px #00f0ff88}
+.tg{display:flex;gap:12px;align-items:center;padding:13px;border:1px solid var(--ln);border-radius:12px;margin-top:8px}.tg i{width:24px;height:24px;border-radius:7px;border:2px solid var(--mu);flex:none;display:grid;place-items:center;font-style:normal}
+.tg.on{border-color:var(--gr)}.tg.on i{background:var(--gr);border-color:var(--gr);color:#001}
+button{font:600 15px system-ui;border:1px solid var(--ln);background:#0b1226;color:var(--tx);border-radius:12px;padding:13px;width:100%}
+.main{background:linear-gradient(90deg,var(--cy),var(--vi));color:#001;border:0;margin-top:14px;font-size:16px;box-shadow:0 0 20px #8a5cff55}.main:disabled{opacity:.3;box-shadow:none}
+.ghost{background:none;color:var(--rd);border-color:#ff3d7155;margin-top:8px;font-size:13px}.sm{width:auto;padding:8px 12px;font-size:13px}
+.kp{display:grid;grid-template-columns:1fr 1fr;gap:10px}.kp div{background:#070c1a;border:1px solid var(--ln);border-radius:12px;padding:10px}.kp small{color:var(--mu);font-size:11px;display:block}.kp b{font:700 20px ui-monospace,monospace}
+.up{color:var(--gr)}.dn{color:var(--rd)}.ring{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;flex:none}.ring b{width:70px;height:70px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font:700 18px ui-monospace,monospace}
+.gr{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr 1fr;gap:4px;padding:7px 0;border-top:1px solid var(--ln);font-size:13px}.gr.h{color:var(--mu);font-size:11px;border:0}
+.it{padding:11px 0;border-top:1px solid var(--ln);display:flex;justify-content:space-between;gap:8px;font-size:13px}.it small{color:var(--mu)}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#070c1af2;border-top:1px solid var(--ln);padding:6px 6px calc(6px + env(safe-area-inset-bottom));backdrop-filter:blur(12px)}
+nav div{flex:1;text-align:center;padding:8px 0;color:var(--mu);font-size:11px;border-radius:12px}nav div b{display:block;font-size:20px}nav .on{color:var(--cy);text-shadow:0 0 10px var(--cy)}
+#ts{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--cy);color:#001;padding:10px 16px;border-radius:99px;font-weight:600;opacity:0;transition:.3s;pointer-events:none;z-index:9;max-width:90%;text-align:center}#ts.s{opacity:1}
+.ins{border-left:3px solid var(--vi);padding:6px 10px;margin:6px 0;color:var(--tx);font-size:13px;background:#8a5cff14;border-radius:0 8px 8px 0}
+</style></head><body>
+<header><h1>◢ JURNAL DISIPLIN</h1><small id=sub></small></header><main id=m></main><div id=ts></div>
+<nav id=nv></nav>
+<script>
+const K='jd_v1',EMO=['Tenang','Yakin berlebih','FOMO','Ingin balik modal','Ragu','Takut'];
+let S=JSON.parse(localStorage.getItem(K)||'null')||{cfg:{size:.1,sl:30,tp:60,max:2,cd:30,goal:20,url:'',token:''},t:[]};
+let tab='t',F={emo:'',koin:'',reason:'',c1:0,c2:0,c3:0},C={res:'',fee:'0.002',ok:1,note:''},tm;
+const $=s=>document.querySelector(s),today=()=>new Date().toLocaleDateString('sv'),f3=n=>(n>=0?'+':'')+n.toFixed(3),cl_=n=>n>0?'up':n<0?'dn':'',pc=n=>n==null?'–':Math.round(n*100)+'%';
+const save=()=>{localStorage.setItem(K,JSON.stringify(S));push(1)};
+function toast(x){const e=$('#ts');e.textContent=x;e.className='s';clearTimeout(tm);tm=setTimeout(()=>e.className='',2600)}
+function dv(t){const o={...t,rr:t.sl?t.tp/t.sl:0,sizeOk:t.size<=S.cfg.size};if(t.status==='closed'){o.pnl=t.size*t.res/100-t.fee;o.wl=o.pnl>0?'Win':'Loss';o.score=[t.gambar,t.tulis,t.exitOk,o.sizeOk,t.jeda!=='Tidak'].filter(Boolean).length}return o}
+function sess(){const l=S.t.filter(x=>x.date===today()),open=l.find(x=>x.status==='open'),cl=l.filter(x=>x.status==='closed'),last=cl[cl.length-1];let msg='Siap. Satu setup valid saja cukup.',lock=0,cool=0;
+ if(open){lock=1;msg='Ada trade berjalan. Tutup hasilnya dulu.'}
+ else if(l.length>=S.cfg.max){lock=1;msg={WW:'Win lalu Win: selesai, tutup terminal.',WL:'Win lalu Loss: selesai, tidak ada trade ketiga.',LW:'Loss lalu Win: sudah impas, selesai.',LL:'Loss lalu Loss: selesai, lanjut besok.'}[cl.map(x=>dv(x).wl[0]).join('')]||'Batas trade sesi tercapai. Selesai hari ini.'}
+ else if(last&&dv(last).wl==='Loss'){cool=last.closeTs+S.cfg.cd*6e4-Date.now();if(cool>0){lock=1;msg='Jeda setelah loss. Napas dulu, jangan balas dendam.'}else cool=0}
+ return{l,open,cl,last,lock,msg,cool}}
+function R(){const s=sess();$('#sub').textContent=new Date().toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long'})+' · '+s.l.length+'/'+S.cfg.max+' trade';
+ $('#nv').innerHTML=[['t','◉','Trade'],['r','▤','Rekap'],['h','☰','Riwayat'],['s','⚙','Setelan']].map(a=>`<div class="${tab===a[0]?'on':''}" onclick="tab='${a[0]}';R()"><b>${a[1]}</b>${a[2]}</div>`).join('');
+ $('#m').innerHTML={t:vT,r:vR,h:vH,s:vS}[tab](s)}
+function vT(s){const c=S.cfg;F.size??=c.size;F.sl??=c.sl;F.tp??=c.tp;
+ let h=`<div class="ban ${s.lock?'lk':''}"><b>${s.lock?'⛔ TERKUNCI':'✅ BOLEH TRADE'}</b><span>${s.msg}</span>${s.cool>0?'<div class=cd id=cd></div>':''}</div>`;
+ if(s.open){const t=s.open;return h+`<div class=card><h3>${t.koin} <small>${t.emo} · ${t.size} SOL · SL ${t.sl}% · TP ${t.tp}%</small></h3>
+ <div class=g2><button onclick="C.res=-${t.sl};R()">Kena Stop −${t.sl}%</button><button onclick="C.res=${t.tp};R()">Kena Target +${t.tp}%</button></div>
+ <label>Hasil akhir (%)</label><input type=number inputmode=decimal value="${C.res}" oninput="C.res=this.value">
+ <label>Fee total (SOL)</label><input type=number inputmode=decimal step=any value="${C.fee}" oninput="C.fee=this.value">
+ <div class="tg ${C.ok?'on':''}" onclick="C.ok^=1;R()"><i>${C.ok?'✓':''}</i>Keluar sesuai rencana (tidak panik / serakah)</div>
+ <label>Catatan / pelajaran (jujur)</label><textarea oninput="C.note=this.value">${C.note}</textarea>
+ <button class=main onclick="closeT('${t.id}')">SIMPAN HASIL</button></div>`}
+ const ck=[['c1','Area entry sudah digambar'],['c2','Stop, target & size sudah tertulis'],['c3','Alasan = setup, bukan balik modal / FOMO']],ok=F.c1&&F.c2&&F.c3&&!s.lock&&F.koin&&F.emo;
+ return h+`<div class=card><h4>Kartu pre-trade</h4>${ck.map(a=>`<div class="tg ${F[a[0]]?'on':''}" onclick="F.${a[0]}^=1;R()"><i>${F[a[0]]?'✓':''}</i>${a[1]}</div>`).join('')}</div>
+ <div class=card><h4>Setup</h4><label>Nama koin</label><input value="${F.koin}" placeholder="mis. BONK" oninput="F.koin=this.value;gate()">
+ <label>Emosi saat ini (jujur)</label><div class=chips>${EMO.map(e=>`<div class="chip ${F.emo===e?'on':''}" onclick="F.emo='${e}';R()">${e}</div>`).join('')}</div>
+ <div class=g3><div><label>Size (SOL)</label><input type=number inputmode=decimal step=any value="${F.size}" oninput="F.size=this.value;rr()"></div><div><label>Stop %</label><input type=number inputmode=decimal value="${F.sl}" oninput="F.sl=this.value;rr()"></div><div><label>Target %</label><input type=number inputmode=decimal value="${F.tp}" oninput="F.tp=this.value;rr()"></div></div>
+ <div id=rr style="margin-top:8px;font-size:13px"></div>
+ <label>Alasan entry</label><textarea oninput="F.reason=this.value">${F.reason}</textarea>
+ <button class=main id=go ${ok?'':'disabled'} onclick="start()">MULAI TRADE</button>
+ ${ok?'':'<button class=ghost onclick="start(1)">Tetap masuk (dicatat sebagai pelanggaran)</button>'}</div>`}
+function rr(){const e=$('#rr');if(!e)return;const r=F.sl?F.tp/F.sl:0;e.innerHTML=`R:R <b class="${r>=2?'up':'dn'}">1:${r.toFixed(1)}</b>`+(+F.size>S.cfg.size?` · <b class=dn>size melebihi aturan (${S.cfg.size})</b>`:'')}
+function gate(){const s=sess(),b=$('#go');if(b)b.disabled=!(F.c1&&F.c2&&F.c3&&!s.lock&&F.koin&&F.emo)}
+function start(force){const s=sess();if(s.open)return;if(!F.koin||!F.emo)return toast('Isi nama koin & emosi dulu');if(!(F.c1&&F.c2&&F.c3&&!s.lock)&&!force)return;
+ const prev=s.last?(dv(s.last).wl==='Win'?'Setelah Win':'Setelah Loss'):'Pertama hari ini';let jeda='Tidak perlu';if(s.last&&dv(s.last).wl==='Loss')jeda=Date.now()-s.last.closeTs>=S.cfg.cd*6e4?'Ya':'Tidak';
+ S.t.push({id:Date.now().toString(36),ts:Date.now(),date:today(),n:s.l.length+1,prev,emo:F.emo,koin:F.koin.toUpperCase(),size:+F.size,sl:+F.sl,tp:+F.tp,reason:F.reason,gambar:!!F.c1,tulis:!!F.c2,setupOk:!!F.c3,jeda,status:'open'});
+ F={emo:'',koin:'',reason:'',c1:0,c2:0,c3:0};save();toast('Trade dicatat. Patuhi stop & target.');R()}
+function closeT(id){if(C.res===''||isNaN(C.res))return toast('Isi hasil akhir (%)');const t=S.t.find(x=>x.id===id);Object.assign(t,{res:+C.res,fee:+C.fee||0,exitOk:!!C.ok,note:C.note,closeTs:Date.now(),status:'closed'});const d=dv(t);
+ C={res:'',fee:'0.002',ok:1,note:''};save();toast(`${d.wl} ${f3(d.pnl)} SOL · Skor disiplin ${d.score}/5`);R()}
+function agg(a){const w=a.filter(x=>x.wl==='Win'),l=a.filter(x=>x.wl==='Loss'),s=(x,k)=>x.reduce((p,q)=>p+q[k],0);return{n:a.length,w:w.length,wr:a.length?w.length/a.length:null,pnl:s(a,'pnl'),aw:w.length?s(w,'pnl')/w.length:null,al:l.length?s(l,'pnl')/l.length:null,pf:l.length&&s(l,'pnl')?s(w,'pnl')/-s(l,'pnl'):null,sc:a.length?s(a,'score')/a.length:null}}
+function vR(){const L=S.t.filter(x=>x.status==='closed').map(dv),a=agg(L),g=S.cfg.goal,p=Math.min(1,L.length/g),r=(f)=>L.length?pc(L.filter(f).length/L.length):'–';
+ const grp=(ti,ks,f)=>`<div class=card><h4>${ti}</h4><div class="gr h"><span></span><span>Trade</span><span>Win</span><span>PnL</span><span>Skor</span></div>`+ks.map(k=>{const q=agg(L.filter(t=>f(t)===k));return`<div class=gr><span>${k}</span><span>${q.n}</span><span>${pc(q.wr)}</span><span class="${cl_(q.pnl)}">${q.n?f3(q.pnl):'–'}</span><span>${q.sc==null?'–':q.sc.toFixed(1)}</span></div>`}).join('')+'</div>';
+ const le=EMO.map(e=>[e,L.filter(t=>t.emo===e&&t.wl==='Loss').length]).sort((x,y)=>y[1]-x[1])[0],hi=agg(L.filter(t=>t.score>=4)),lo=agg(L.filter(t=>t.score<=3));let ins='';
+ if(le&&le[1])ins+=`<div class=ins>Emosi paling sering sebelum loss: <b>${le[0]}</b> (${le[1]}x).</div>`;
+ if(hi.n&&lo.n)ins+=`<div class=ins>Disiplin tinggi: ${f3(hi.pnl)} SOL (${hi.n} trade) vs rendah: ${f3(lo.pnl)} SOL (${lo.n} trade).</div>`;
+ return`<div class=card style="display:flex;gap:14px;align-items:center"><div class=ring style="background:conic-gradient(var(--cy) ${p*360}deg,var(--ln) 0)"><b>${L.length}/${g}</b></div><div><h3 style="margin:0">Misi ${g} trade</h3><small style="color:var(--mu)">Fokus ke kepatuhan, bukan profit.</small></div></div>${ins}
+ <div class=card><div class=kp><div><small>WIN RATE</small><b>${pc(a.wr)}</b></div><div><small>TOTAL PNL (SOL)</small><b class="${cl_(a.pnl)}">${f3(a.pnl)}</b></div><div><small>PROFIT FACTOR</small><b>${a.pf==null?'–':a.pf.toFixed(2)}</b></div><div><small>RATA SKOR DISIPLIN</small><b>${a.sc==null?'–':a.sc.toFixed(1)}/5</b></div><div><small>RATA PNL WIN / LOSS</small><b style="font-size:14px">${a.aw==null?'–':f3(a.aw)} / ${a.al==null?'–':f3(a.al)}</b></div><div><small>MELEBIHI BATAS SESI</small><b class=dn>${L.filter(t=>t.n>S.cfg.max).length}</b></div></div>
+ <div class=kp style="margin-top:10px"><div><small>GAMBAR AREA</small><b>${r(t=>t.gambar)}</b></div><div><small>SIZE SESUAI</small><b>${r(t=>t.sizeOk)}</b></div><div><small>KELUAR SESUAI RENCANA</small><b>${r(t=>t.exitOk)}</b></div><div><small>JEDA DIPATUHI</small><b>${(()=>{const j=L.filter(t=>t.jeda!=='Tidak perlu');return j.length?pc(j.filter(t=>t.jeda==='Ya').length/j.length):'–'})()}</b></div></div></div>
+ ${grp('Berdasarkan emosi',EMO,t=>t.emo)}${grp('Setelah hasil sebelumnya',['Pertama hari ini','Setelah Win','Setelah Loss'],t=>t.prev)}${grp('Berdasarkan disiplin',['Tinggi (4-5)','Rendah (0-3)'],t=>t.score>=4?'Tinggi (4-5)':'Rendah (0-3)')}
+ <div class=card><h4>Bagikan ke komunitas</h4><div class="tg ${S.sharePnl?'on':''}" onclick="S.sharePnl^=1;save();R()"><i>${S.sharePnl?'✓':''}</i>Sertakan PnL (SOL)</div><div class=g2 style="margin-top:10px"><button onclick="share()">✈ Telegram</button><button onclick="share(1)">⧉ Salin teks</button></div></div>`}
+function recapText(){const L=S.t.filter(x=>x.status==='closed').map(dv),a=agg(L),n=L.length,r=f=>n?pc(L.filter(f).length/n):'–';
+ return['📊 REKAP JURNAL DISIPLIN',`Trade selesai: ${n}/${S.cfg.goal}`,`Win rate: ${pc(a.wr)}`,`Rata skor disiplin: ${a.sc==null?'–':a.sc.toFixed(1)}/5`,`Gambar area: ${r(t=>t.gambar)} · Size sesuai: ${r(t=>t.sizeOk)} · Keluar sesuai rencana: ${r(t=>t.exitOk)}`,...(S.sharePnl?[`PnL bersih: ${f3(a.pnl)} SOL`]:[]),'Fokus disiplin, bukan profit. Bukan saran finansial.'].join('\n')}
+function share(copy){if(!S.t.some(x=>x.status==='closed'))return toast('Belum ada trade selesai');const t=recapText();
+ if(copy)return(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('Teks disalin'),()=>toast('Gagal menyalin'));
+ window.open('https://t.me/share/url?url='+encodeURIComponent(location.href.split('#')[0])+'&text='+encodeURIComponent(t),'_blank')}
+function vH(){const L=[...S.t].reverse().map(dv);return`<div class=card><h4>Riwayat</h4>${L.length?L.map(t=>`<div class=it><div><b>${t.koin}</b> <small>${t.date} · ${t.emo} · ${t.prev}</small><br><small>${t.status==='open'?'sedang berjalan':'Skor '+t.score+'/5 · '+(t.note||t.reason||'')}</small></div><div style="text-align:right">${t.status==='open'?'⏳':`<b class="${cl_(t.pnl)}">${f3(t.pnl)}</b>`}<br><small onclick="del('${t.id}')" style="color:var(--rd)">hapus</small></div></div>`).join(''):'<small style="color:var(--mu)">Belum ada trade.</small>'}</div>`}
+function del(id){if(confirm('Hapus trade ini? (di Google Sheet tidak ikut terhapus)')){S.t=S.t.filter(x=>x.id!==id);save();R()}}
+function vS(){const c=S.cfg,i=(k,l)=>`<div><label>${l}</label><input type=number inputmode=decimal step=any value="${c[k]}" onchange="S.cfg.${k}=+this.value;save()"></div>`;
+ return`<div class=card><h4>Aturan trading</h4><div class=g2>${i('size','Size maks (SOL)')}${i('sl','Stop standar %')}${i('tp','Target min %')}${i('max','Maks trade / sesi')}${i('cd','Jeda setelah loss (menit)')}${i('goal','Misi jumlah trade')}</div></div>
+ <div class=card><h4>Google Sheet</h4><label>URL Web App (Apps Script)</label><input value="${c.url}" placeholder="https://script.google.com/macros/s/.../exec" onchange="S.cfg.url=this.value.trim();save()"><label>Token rahasia (sama dengan di Code.gs)</label><input value="${c.token}" onchange="S.cfg.token=this.value.trim();save()">
+ <div class=g2 style="margin-top:12px"><button onclick="push()">⬆ Kirim ke Sheet</button><button onclick="pull()">⬇ Tarik dari Sheet</button></div></div>`}
+const row=(t,i)=>{const d=dv(t),c=t.status==='closed';return[i+1,t.date,t.n,t.koin,t.prev,t.emo,t.gambar?'Ya':'Tidak',t.tulis?'Ya':'Tidak',t.size,t.sl/100,t.tp/100,d.rr,c?t.res/100:'',c?t.fee:'',c?d.pnl:'',c?d.wl:'',c?(t.exitOk?'Ya':'Tidak'):'',d.sizeOk?'Ya':'Tidak',t.jeda,c?d.score:'',t.reason||'',t.note||'',t.id,JSON.stringify(t)]};
+async function push(q){const c=S.cfg;if(!c.url)return;try{const r=await(await fetch(c.url,{method:'POST',body:JSON.stringify({token:c.token,rows:S.t.map(row)})})).json();if(!q)toast(r.ok?'Tersinkron ke Google Sheet ✓':'Token salah')}catch(e){if(!q)toast('Gagal sinkron. Cek URL / internet.')}}
+async function pull(){const c=S.cfg;if(!c.url)return toast('Isi URL dulu');try{const r=await(await fetch(c.url+'?token='+encodeURIComponent(c.token))).json();if(!r.ok)return toast('Token salah');let n=0;r.rows.forEach(x=>{if(!S.t.some(y=>y.id===x.id)){S.t.push(x);n++}});S.t.sort((a,b)=>a.ts-b.ts);localStorage.setItem(K,JSON.stringify(S));toast(n+' trade ditarik');R()}catch(e){toast('Gagal menarik data')}}
+setInterval(()=>{const e=$('#cd');if(!e)return;const c=sess().cool;if(c<=0)return R();const s=Math.ceil(c/1e3);e.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},1000);
+R();rr();if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
+</script></body></html>
